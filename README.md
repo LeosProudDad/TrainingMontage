@@ -1,4 +1,4 @@
-LeosProudDad/TrainingMontage.gitWeek 1 — Enumeration Core Skills
+Enumeration Core Skills
 
 Goal: Build muscle memory for service discovery and basic exploitation.
 
